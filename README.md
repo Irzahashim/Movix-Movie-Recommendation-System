@@ -23,10 +23,10 @@ Developed as our 3rd-Semester **Data Structures & Algorithms (DSA)** project at 
 
 | Home & Live Autocomplete (BST) | Movie Profile & Recommendations (Max-Heap) |
 | :---: | :---: |
-| ![Home Page](home.png) | ![Movie Page](movie.png) |
+| ![Home Page](<Screenshot (1091).png>) | ![Movie Page](<Screenshot (1092).png>) |
 
 ### Developer View (Live Data Structures & BST vs. AVL Benchmark)
-![Developer View](dev.png)
+![Developer View](<Screenshot (1093).png>)
 
 
 ## 🧠 Data Structures & Algorithms Architecture

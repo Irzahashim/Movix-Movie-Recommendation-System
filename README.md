@@ -19,6 +19,15 @@ Developed as our 3rd-Semester **Data Structures & Algorithms (DSA)** project at 
 * **Built-In Developer View:** Inspect live tree heights, traversals (`Preorder`, `Inorder`, `Postorder`, `Level-order`), and run a real-time **BST vs. AVL worst-case benchmark**.
 
 ---
+## 📸 Screenshots
+
+| Home & Live Autocomplete (BST) | Movie Profile & Recommendations (Max-Heap) |
+| :---: | :---: |
+| ![Home Page](home.png) | ![Movie Page](movie.png) |
+
+### Developer View (Live Data Structures & BST vs. AVL Benchmark)
+![Developer View](dev.png)
+
 
 ## 🧠 Data Structures & Algorithms Architecture
 
